@@ -580,6 +580,16 @@ a:hover {
 }
 
 /* ---------- contact form (Formspree) ---------- */
+.steps {
+  margin-bottom: 20px;
+}
+.steps ol {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+.steps li + li {
+  margin-top: 6px;
+}
 .contact input,
 .contact textarea {
   display: block;
